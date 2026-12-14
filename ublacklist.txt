@@ -523,6 +523,7 @@
 *://*.boredapeyachtclub.store/*
 *://*.borislelay.com/*
 *://*.bostonleader.com/*
+*://*.bostontimes.org/*
 *://*.bottomline.nz/*
 *://*.boulderleader.com/*
 *://*.boulevard-voltaire.fr/*
@@ -658,6 +659,7 @@
 *://*.censortrack.org/*
 *://*.centennialstatenews.com/*
 *://*.centerforsecuritypolicy.org/*
+*://*.centerplotdaily.com/*
 *://*.centipedenation.com/*
 *://*.centralalamedanews.com/*
 *://*.centralbrowardnews.com/*
@@ -713,6 +715,7 @@
 *://*.chernigov-news.ru/*
 *://*.chernovcy-news.ru/*
 *://*.cherylchumley.com/*
+*://*.chicagochron.com/*
 *://*.chick.com/*
 *://*.chicotimes.com/*
 *://*.chieuseatempcomplet.com/*
@@ -1008,6 +1011,7 @@
 *://*.dcgazette.com/*
 *://*.dcleaks.com/*
 *://*.dcpizzagate.wordpress.com/*
+*://*.dcweekly.org/*
 *://*.de.news-front.info/*
 *://*.de.rt.com/*
 *://*.de.sott.net/*
@@ -1649,6 +1653,7 @@
 *://*.geopolitika.ru/*
 *://*.geopolitique-profonde.com/*
 *://*.geopolmonitor.com/*
+*://*.georgiagazette.us/*
 *://*.georgiamountainnews.com/*
 *://*.germanicunity.home.blog/*
 *://*.germany.connectingconsciousness.org/*
@@ -1678,6 +1683,7 @@
 *://*.globalwarminghoax.com/*
 *://*.gloucestertoday.com/*
 *://*.glyphosate.news/*
+*://*.gnews.cz/*
 *://*.gnews.org/*
 *://*.gnosticwarrior.com/*
 *://*.go.thetruthaboutvaccines.com/*
@@ -1800,6 +1806,7 @@
 *://*.healthy-holistic-living.com/*
 *://*.healthyandnaturalworld.com/*
 *://*.heartland.org/*
+*://*.heartlandherald.us/*
 *://*.heavenlystate.com/*
 *://*.heavy.com/*
 *://*.heliogenic.net/*
@@ -2342,6 +2349,8 @@
 *://*.locals.com/*
 *://*.lockdownsceptics.org/*
 *://*.lolihunter.su/*
+*://*.londonchronicle.news/*
+*://*.londoncrier.co.uk/*
 *://*.londonreal.tv/*
 *://*.longviewtimes.com/*
 *://*.loomered.com/*
@@ -2498,6 +2507,7 @@
 *://*.michaeltsarion.com/*
 *://*.michelmaffesoli.org/*
 *://*.michiganfreedejurestate.us/*
+*://*.michigantribune.org/*
 *://*.midcitytimes.com/*
 *://*.midcoasttimes.com/*
 *://*.midcoasttoday.com/*
@@ -2590,6 +2600,7 @@
 *://*.mymilitia.com/*
 *://*.mypatriotsnetwork.com/*
 *://*.mypillow.com/*
+*://*.myrotvorets.center/*
 *://*.myrtlebeachleader.com/*
 *://*.mystore.com/*
 *://*.myth20c.wordpress.com/*
@@ -2702,6 +2713,7 @@
 *://*.netarrantnews.com/*
 *://*.netwrks.io/*
 *://*.netzfrauen.org/*
+*://*.nevadaannouncer.com/*
 *://*.nevadadesertpatriot.weebly.com/*
 *://*.nevalleytimes.com/*
 *://*.nevermontnews.com/*
@@ -2749,6 +2761,7 @@
 *://*.newsdog.today/*
 *://*.newsexaminer.net/*
 *://*.newsfrompolitics.com/*
+*://*.newsguard.tech/*
 *://*.newsguardexposed.com/*
 *://*.newsguardtruth.com/*
 *://*.newslo.com/*
@@ -2823,6 +2836,7 @@
 *://*.northbluegrassnews.com/*
 *://*.northbostonnews.com/*
 *://*.northbrowardnews.com/*
+*://*.northcarolinacourier.us/*
 *://*.northcharlottetoday.com/*
 *://*.northchestertoday.com/*
 *://*.northcincynews.com/*
@@ -3042,6 +3056,7 @@
 *://*.orbys.net/*
 *://*.orderoffreedom.com/*
 *://*.oreacionario.blog.br/*
+*://*.oreshnik24.net/*
 *://*.organicconsumers.org/*
 *://*.organicfarming.news/*
 *://*.orientalreview.org/*
@@ -3108,6 +3123,7 @@
 *://*.patriactionary.wordpress.com/*
 *://*.patrickdhampton.net/*
 *://*.patriot-foundation.com/*
+*://*.patriotbeacon.us/*
 *://*.patriotchronicle.com/*
 *://*.patriotcoalition.com/*
 *://*.patriotcoalition.org/*
@@ -3156,6 +3172,7 @@
 *://*.pegida.de/*
 *://*.pegidaoffiziell.wordpress.com/*
 *://*.pelicanstatenews.com/*
+*://*.pennsylvaniamessenger.com/*
 *://*.pensabrasil.com/*
 *://*.pensacolatimes.com/*
 *://*.pensee-libre.fr/*
@@ -3300,6 +3317,7 @@
 *://*.prosecutenow.com/*
 *://*.protectingthesecondamendment.com/*
 *://*.protectionist.net/*
+*://*.proudamerican.cc/*
 *://*.proudboys.com.au/*
 *://*.proudboyscalgary.com/*
 *://*.proudboysphiladlphia.com/*
@@ -3504,6 +3522,7 @@
 *://*.rightreport.com/*
 *://*.rightsfreedoms.wordpress.com/*
 *://*.rightsidenews.com/*
+*://*.rightwingrev.com/*
 *://*.rilenews.com/*
 *://*.rinf.com/*
 *://*.ring.fr/*

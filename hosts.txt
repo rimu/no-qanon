@@ -1034,6 +1034,8 @@
 0.0.0.0 www.borislelay.com
 0.0.0.0 bostonleader.com
 0.0.0.0 www.bostonleader.com
+0.0.0.0 bostontimes.org
+0.0.0.0 www.bostontimes.org
 0.0.0.0 bottomline.nz
 0.0.0.0 www.bottomline.nz
 0.0.0.0 boulderleader.com
@@ -1304,6 +1306,8 @@
 0.0.0.0 www.centennialstatenews.com
 0.0.0.0 centerforsecuritypolicy.org
 0.0.0.0 www.centerforsecuritypolicy.org
+0.0.0.0 centerplotdaily.com
+0.0.0.0 www.centerplotdaily.com
 0.0.0.0 centipedenation.com
 0.0.0.0 www.centipedenation.com
 0.0.0.0 centralalamedanews.com
@@ -1414,6 +1418,8 @@
 0.0.0.0 www.chernovcy-news.ru
 0.0.0.0 cherylchumley.com
 0.0.0.0 www.cherylchumley.com
+0.0.0.0 chicagochron.com
+0.0.0.0 www.chicagochron.com
 0.0.0.0 chick.com
 0.0.0.0 www.chick.com
 0.0.0.0 chicotimes.com
@@ -2004,6 +2010,8 @@
 0.0.0.0 www.dcleaks.com
 0.0.0.0 dcpizzagate.wordpress.com
 0.0.0.0 www.dcpizzagate.wordpress.com
+0.0.0.0 dcweekly.org
+0.0.0.0 www.dcweekly.org
 0.0.0.0 de.news-front.info
 0.0.0.0 www.de.news-front.info
 0.0.0.0 de.rt.com
@@ -3286,6 +3294,8 @@
 0.0.0.0 www.geopolitique-profonde.com
 0.0.0.0 geopolmonitor.com
 0.0.0.0 www.geopolmonitor.com
+0.0.0.0 georgiagazette.us
+0.0.0.0 www.georgiagazette.us
 0.0.0.0 georgiamountainnews.com
 0.0.0.0 www.georgiamountainnews.com
 0.0.0.0 germanicunity.home.blog
@@ -3344,6 +3354,8 @@
 0.0.0.0 www.gloucestertoday.com
 0.0.0.0 glyphosate.news
 0.0.0.0 www.glyphosate.news
+0.0.0.0 gnews.cz
+0.0.0.0 www.gnews.cz
 0.0.0.0 gnews.org
 0.0.0.0 www.gnews.org
 0.0.0.0 gnosticwarrior.com
@@ -3588,6 +3600,8 @@
 0.0.0.0 www.healthyandnaturalworld.com
 0.0.0.0 heartland.org
 0.0.0.0 www.heartland.org
+0.0.0.0 heartlandherald.us
+0.0.0.0 www.heartlandherald.us
 0.0.0.0 heavenlystate.com
 0.0.0.0 www.heavenlystate.com
 0.0.0.0 heavy.com
@@ -4672,6 +4686,10 @@
 0.0.0.0 www.lockdownsceptics.org
 0.0.0.0 lolihunter.su
 0.0.0.0 www.lolihunter.su
+0.0.0.0 londonchronicle.news
+0.0.0.0 www.londonchronicle.news
+0.0.0.0 londoncrier.co.uk
+0.0.0.0 www.londoncrier.co.uk
 0.0.0.0 londonreal.tv
 0.0.0.0 www.londonreal.tv
 0.0.0.0 longviewtimes.com
@@ -4984,6 +5002,8 @@
 0.0.0.0 www.michelmaffesoli.org
 0.0.0.0 michiganfreedejurestate.us
 0.0.0.0 www.michiganfreedejurestate.us
+0.0.0.0 michigantribune.org
+0.0.0.0 www.michigantribune.org
 0.0.0.0 midcitytimes.com
 0.0.0.0 www.midcitytimes.com
 0.0.0.0 midcoasttimes.com
@@ -5168,6 +5188,8 @@
 0.0.0.0 www.mypatriotsnetwork.com
 0.0.0.0 mypillow.com
 0.0.0.0 www.mypillow.com
+0.0.0.0 myrotvorets.center
+0.0.0.0 www.myrotvorets.center
 0.0.0.0 myrtlebeachleader.com
 0.0.0.0 www.myrtlebeachleader.com
 0.0.0.0 mystore.com
@@ -5392,6 +5414,8 @@
 0.0.0.0 www.netwrks.io
 0.0.0.0 netzfrauen.org
 0.0.0.0 www.netzfrauen.org
+0.0.0.0 nevadaannouncer.com
+0.0.0.0 www.nevadaannouncer.com
 0.0.0.0 nevadadesertpatriot.weebly.com
 0.0.0.0 www.nevadadesertpatriot.weebly.com
 0.0.0.0 nevalleytimes.com
@@ -5486,6 +5510,8 @@
 0.0.0.0 www.newsexaminer.net
 0.0.0.0 newsfrompolitics.com
 0.0.0.0 www.newsfrompolitics.com
+0.0.0.0 newsguard.tech
+0.0.0.0 www.newsguard.tech
 0.0.0.0 newsguardexposed.com
 0.0.0.0 www.newsguardexposed.com
 0.0.0.0 newsguardtruth.com
@@ -5634,6 +5660,8 @@
 0.0.0.0 www.northbostonnews.com
 0.0.0.0 northbrowardnews.com
 0.0.0.0 www.northbrowardnews.com
+0.0.0.0 northcarolinacourier.us
+0.0.0.0 www.northcarolinacourier.us
 0.0.0.0 northcharlottetoday.com
 0.0.0.0 www.northcharlottetoday.com
 0.0.0.0 northchestertoday.com
@@ -6072,6 +6100,8 @@
 0.0.0.0 www.orderoffreedom.com
 0.0.0.0 oreacionario.blog.br
 0.0.0.0 www.oreacionario.blog.br
+0.0.0.0 oreshnik24.net
+0.0.0.0 www.oreshnik24.net
 0.0.0.0 organicconsumers.org
 0.0.0.0 www.organicconsumers.org
 0.0.0.0 organicfarming.news
@@ -6204,6 +6234,8 @@
 0.0.0.0 www.patrickdhampton.net
 0.0.0.0 patriot-foundation.com
 0.0.0.0 www.patriot-foundation.com
+0.0.0.0 patriotbeacon.us
+0.0.0.0 www.patriotbeacon.us
 0.0.0.0 patriotchronicle.com
 0.0.0.0 www.patriotchronicle.com
 0.0.0.0 patriotcoalition.com
@@ -6300,6 +6332,8 @@
 0.0.0.0 www.pegidaoffiziell.wordpress.com
 0.0.0.0 pelicanstatenews.com
 0.0.0.0 www.pelicanstatenews.com
+0.0.0.0 pennsylvaniamessenger.com
+0.0.0.0 www.pennsylvaniamessenger.com
 0.0.0.0 pensabrasil.com
 0.0.0.0 www.pensabrasil.com
 0.0.0.0 pensacolatimes.com
@@ -6588,6 +6622,8 @@
 0.0.0.0 www.protectingthesecondamendment.com
 0.0.0.0 protectionist.net
 0.0.0.0 www.protectionist.net
+0.0.0.0 proudamerican.cc
+0.0.0.0 www.proudamerican.cc
 0.0.0.0 proudboys.com.au
 0.0.0.0 www.proudboys.com.au
 0.0.0.0 proudboyscalgary.com
@@ -6996,6 +7032,8 @@
 0.0.0.0 www.rightsfreedoms.wordpress.com
 0.0.0.0 rightsidenews.com
 0.0.0.0 www.rightsidenews.com
+0.0.0.0 rightwingrev.com
+0.0.0.0 www.rightwingrev.com
 0.0.0.0 rilenews.com
 0.0.0.0 www.rilenews.com
 0.0.0.0 rinf.com
